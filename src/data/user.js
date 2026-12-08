@@ -82,11 +82,18 @@ const INFO = {
 
 	works: [
 		{
+			title: "Singapore Police Force",
+			jobTitle: "National Service",
+			description: "",
+			logo: "https://nus.edu.sg/cfg/images/default-source/events-company-logo/singapore-police-force.png?sfvrsn=a96972b4_2",
+			duration: "October 2026 - Present"
+		},
+		{
 			title: "Monetary Authority of Singapore",
 			jobTitle: "Intern",
-			description: "During this internship I worked under the Information Technology Department in the Enterprise Platform Division in the Robotic Process Automation team. I learned valuable skills such as Blue Prism to automate processes in MAS.",
-			logo: "https://media.licdn.com/dms/image/v2/D560BAQE1brqQnxYscA/company-logo_100_100/company-logo_100_100/0/1680747615720/mas_logo?e=1776902400&v=beta&t=9om6gd26exaCWu7IYNocZ5q6vRPiLW9O1XFcnXqFoXE",
-			duration: "April 2025 - Present"
+			description: "Developed hands-on experience with Blue Prism to automate business processes at MAS, contributing to improved operational efficiency. Supported process documentation efforts and ensured workflows aligned with business requirements. Additionally, assisted in the coordination of events by managing registrations and supporting on-site crowd management.",
+			logo: "https://static.scholarschoice.com.sg/wp-content/uploads/2019/02/MAS-Logo.png",
+			duration: "April 2025 - May 2026"
 		},
 		{
 			title: "Aftershock PC",
