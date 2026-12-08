@@ -41,7 +41,6 @@ const INFO = {
 			{ name: "Blue Prism", icon: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOKp-03nMpIuw0t3VQ_584i0VgqyAG2I4YiA&s" },
 			{ name: "UiPath", icon: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTextz3wpDEU_w4Q_6zzG3HmTrWsx5NlunQVw&s" },
 			{ name: "Flask", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" },
-			{ name: "AWS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" },
 		],
 	},
 

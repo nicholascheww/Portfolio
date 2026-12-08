@@ -39,6 +39,7 @@ const Homepage = () => {
 				<title>{INFO.main.title}</title>
 				<meta name="description" content={currentSEO.description} />
 				<meta name="keywords" content={currentSEO.keywords.join(", ")} />
+				<meta name="viewport" content="width=device-width, initial-scale=1" />
 				<link
 					href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap"
 					rel="stylesheet"
